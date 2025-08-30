@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="contact-us">
+      <div class="title">
+        <h2>Contact Us</h2>
+      </div>
+      <div class="box">
+        <div class="contact form">
+          <p>Please fill out the contact form below:</p>
+          <p>
+            Please give us time to respond to your request during normal
+            business hours.
+          </p>
+          <br>
+          <form >
+            <div class="formBox">
+              <div class="row50">
+                <div class="inputBox">
+                  <span>First Name</span>
+                  <input type="text" placeholder="Enter Your Name" name="First Name"/>
+                </div>
+                <div class="inputBox">
+                  <span>Last Name</span>
+                  <input type="text" placeholder="Enter Your Name" name="last name"/>
+                </div>
+              </div>
+
+              <div class="row50">
+                <div class="inputBox">
+                  <span>Email</span>
+                  <input type="text" placeholder="Enter email address" name="your mail"/>
+                </div>
+                <div class="inputBox">
+                  <span>Phone</span>
+                  <input type="text" placeholder="Enter Your No." name="your no"/>
+                </div>
+              </div>
+
+
+              <div class="row100">
+                <div class="inputBox">
+                  <span>Subject</span>
+                  <select>
+                    <option value="General enquiry">General enquiry</option>
+                    <option value="Media request">Media request</option>
+                    <option value="Speaker/event request">Speaker/event request</option>
+                    <option value="Complaint">Complaint</option>
+                  </select>
+                </div>
+
+              </div>
+
+              <div class="row100">
+                <div class="inputBox">
+                  <span>Question or Comments</span>
+                 <textarea placeholder="...." name="your message"></textarea>
+                </div>
+              </div>
+
+              <div class="row100">
+                <div class="inputBox">
+              <a href="mailto:pritamdahiphale2003@gmail.com">
+              <input type="submit" onclick="window.open('https://mail.google.com')" name=""></a>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="contact info">
+            <p>To learn more about the Centre for Women’s Safety <br> and Wellbeing, you can contact us at:</p>
+            <div class="infoBox">
+                 <ul class="sci">
+                    <li><ion-icon name="location-outline"></ion-icon>Pune, Maharashtra</li>
+                    <li><ion-icon name="call-outline"></ion-icon>+91 12345678</li>
+                    <li><ion-icon name="mail-outline"></ion-icon>abc@gmail.com</li>
+                 </ul>
+                 </div>
+
+        </div>
+        <div class="contact map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8053915.720409302!2d76.9460059770108!3d21.508421869367005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30635ff06b92b791%3A0xd78c4fa1854213a6!2sIndia!5e0!3m2!1sen!2sin!4v1696093059318!5m2!1sen!2sin"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+    <script>
+        function openGmail() {
+            window.location.href = "https://mail.google.com";
+        }
+    </script>
+  </body>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</html>

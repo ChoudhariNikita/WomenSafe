@@ -1,0 +1,104 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Apply a background color */
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    margin: 20px; /* Add space around the page */
+}
+
+/* Style the header */
+header {
+    background-color: #d32f2f;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Style the container */
+.container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Style the image slider container */
+.image-slider-container {
+    display: flex;
+    overflow-x: auto; /* Enable horizontal scrolling */
+    margin: 20px 0;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #f2f2f2;
+}
+
+.image-slider-container img {
+    max-width: 100%;
+    height: auto;
+    margin: 0 10px;
+    border-radius: 5px;
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.image-slider-container img:hover {
+    transform: scale(1.1);
+}
+
+/* Style the mission and vision cards */
+.mission-section {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.mission-card,
+.vision-card {
+    flex: 1;
+    padding: 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    background-color: #f2f2f2;
+}
+
+/* Style the footer */
+footer {
+    background-color: #d32f2f;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Add hover effect to mission and vision cards */
+.mission-card:hover,
+.vision-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0
+
+/* Add CSS styles for the slider container and images here */
+.slider-container {
+  max-width: 600px; /* Adjust the width as needed */
+  margin: 20px auto; /* Center the slider and add space around it */
+  overflow: hidden; /* Hide overflowing images */
+  position: relative;
+}
+
+.slider {
+  display: flex; /* Display images in a row */
+  transition: transform 0.5s ease; /* Add smooth transition effect */
+}
+
+.slider img {
+  width: 100%; /* Ensure images take up the full width of the container */
+  height: auto; /* Maintain aspect ratio */
+}

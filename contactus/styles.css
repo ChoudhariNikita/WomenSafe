@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contact-us{
+    position: relative;
+    width: 100%;
+    padding: 40px 100px;
+}
+
+
+.contact-us .title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+}
+
+.contact-us .title h2{
+   color: #ff7f50; 
+   font-weight: 500;
+}
+
+
+.form{
+    grid-area: form;  
+  }
+  .info{
+      grid-area: info;  
+  }
+  .map{
+      grid-area: map;  
+  }
+
+.contact{
+   padding: 40px;
+   background-color:#fff;
+   box-shadow: 0 5px 35px rgba(0,0,0,0.15) ; 
+}
+
+.box{
+   position: relative;
+   display: grid;
+   grid-template-columns: 2fr 1fr;
+   grid-template-rows: 5fr  4fr;
+   grid-template-areas: 
+   "form info"
+   "form map";
+   grid-gap: 20px;
+   margin-top: 40px;
+}
+.contact{
+    font-weight: 500;
+    color: grey;
+    font-size: 1.4rem;
+    margin-bottom:10px ;
+}
+
+.formBox{
+  position: relative; 
+  width: 100%;  
+}
+.formBox .row50{
+    display: flex;
+    gap: 20px;
+}
+.inputBox{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    width: 50%;
+}
+
+.formBox .row100 .inputBox{
+width: 100%;
+}
+.inputBox span{
+    color: #953192;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.inputBox input{
+  padding: 10px;
+  font-size: 1.1rem;
+  outline: none;
+  border: 1px solid #333;  
+}
+
+select{
+    padding: 10px;
+    font-size: 1.1rem;
+    outline: none;
+    border: 1px solid #333;   
+}
+
+
+.inputBox textarea{
+    padding: 10px;
+    font-size: 1.1rem;
+    outline: none;
+    border: 1px solid #333; 
+    resize: none;
+    min-height: 220px; 
+    margin-bottom: 10px;
+}
+
+.inputBox input[type="submit"]{
+   background-color: #fff;
+   color: #ff7f50; 
+   border: 3px solid #ff7f50;
+   font-size: 1.1rem;
+   font-weight: 500;
+   max-width: 120px;
+   cursor: pointer;
+   padding: 14px 15px;
+
+}
+
+.inputBox input[type="submit"]:hover{
+    background-color: #ff7f50;
+    color: #fff;
+}
+
+.inputBox ::placeholder{
+    color: grey;
+}
+.map{
+    padding: 0;
+}
+
+.map iframe{
+    width: 100%;
+    height: 100%;
+}
+.infoBox{
+    margin-top: 50px;
+}
+.info .infoBox div{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+
+}
+.infoBox ul li{
+    text-decoration: none;
+    padding: 20px;
+    display: flex;
+}
